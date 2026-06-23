@@ -1,0 +1,4 @@
+# Build artifacts are published as GitHub Release assets, not committed.
+*.zip
+_internal/
+build/
