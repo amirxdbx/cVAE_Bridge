@@ -75,16 +75,6 @@ Inside the extracted `CVAE_Bridge_Design_Studio/` folder:
 `reference_<tag>.csv` contains **only** the columns the deterministic filters
 require; the full FE–LCA research inventory is not distributed.
 
-## Building from source (maintainers)
-
-The build compiles the sensitive `src/model.py` to a native `.pyd` (Nuitka
-module mode), then bundles it with PyInstaller so the architecture is never
-shipped as readable source:
-
-```bash
-python deploy/build_app_pyi.py
-```
-
 ## Citation
 
 If you use this software, please cite the associated manuscript (see the main
